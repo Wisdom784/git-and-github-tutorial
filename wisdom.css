@@ -1,0 +1,57 @@
+h1{
+    color: red;
+    font-size: 24px;
+    background-color: aqua;
+}
+.first{
+    /* width and height */
+    width: 100%;
+    max-width: 300px;
+    height: 40vh;
+
+    /* colour */
+    background-color: red;
+
+    /* fonts */
+    font-size: 15px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif.;
+    
+
+
+}
+
+.first{
+    /* borders */
+    border-style: ridge;
+    border-color: rgb(204, 142, 142);
+     color: aqua;
+     
+}
+
+.para1{
+    color: blue !important;
+}
+#para2{
+    color: black;
+}
+.box{
+    width: 250px;
+    border: 5px solid red;
+    padding: 50px;
+    margin: 12px;
+    box-sizing: border-box;
+}
+
+.title{
+    background-color: aquamarine;
+    position: relative;
+    
+}
+.fixed{
+    background-color: rgb(46, 240, 20);
+    position: absolute;
+    top: 0;
+    width: 50vh;
+    margin-top: 12px;
+}
